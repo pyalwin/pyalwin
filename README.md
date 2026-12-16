@@ -4,7 +4,7 @@ I’ve spent more than 12 years building products, connecting systems that weren
 
 Once agents got good at a lot of the work I used to do by hand, I got more interested in what they depend on. Where does their state live? What keeps work running? What happens when a process dies halfway through? That’s what pulls me toward databases, runtimes, and operating systems.
 
-These days I’m a Core Infrastructure engineer at Harvey, working on database performance. Postgres is where I’m starting.
+My day job is Core Infrastructure at Harvey, where I work on database performance. On my own time, I’m pulling apart the systems agents run on. I’m starting with Postgres.
 
 ## Postgres in Focus
 
