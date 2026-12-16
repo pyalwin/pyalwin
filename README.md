@@ -1,10 +1,10 @@
 # Hi, I'm Arun
 
-An agent can write a SQL query in seconds. I’m interested in what happens after that: why Postgres picks one plan over another, what the query costs, and what changes when the data grows. That’s where I’m spending my time right now.
+I’m interested in what agents run on. Where does their state live? What keeps work running? What happens when a process dies halfway through? That takes me into databases, runtimes, and operating systems. I’m starting with Postgres.
 
 Over the past 12+ years, I’ve built product features, designed ERP integrations, and made tools for the engineers building them. As an integrations architect at [Ottimate](https://ottimate.com), I built a platform for connecting customers’ ERPs, retrieval pipelines that could trace an answer back to its source, and a coding agent you could watch as it ran and pick up again later.
 
-I’m a Core Infrastructure engineer at Harvey now, working on database performance. Over time I’ve found myself getting more curious about the layer underneath whatever I’m building. Right now, that layer is the database.
+I’m a Core Infrastructure engineer at Harvey now, working on database performance.
 
 ## Postgres in Focus
 
