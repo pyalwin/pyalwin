@@ -1,10 +1,10 @@
 # Hi, I'm Arun
 
-I’m interested in what agents run on. Where does their state live? What keeps work running? What happens when a process dies halfway through? That takes me into databases, runtimes, and operating systems. I’m starting with Postgres.
+I’ve spent more than 12 years building products, connecting systems that weren’t designed to talk to each other, and making tools for engineers. At [Ottimate](https://ottimate.com), I designed ERP integrations, built retrieval pipelines that could trace an answer back to its source, and built an internal coding agent you could watch as it ran and pick up again later.
 
-Over the past 12+ years, I’ve built product features, designed ERP integrations, and made tools for the engineers building them. As an integrations architect at [Ottimate](https://ottimate.com), I built a platform for connecting customers’ ERPs, retrieval pipelines that could trace an answer back to its source, and a coding agent you could watch as it ran and pick up again later.
+Once agents got good at a lot of the work I used to do by hand, I got more interested in what they depend on. Where does their state live? What keeps work running? What happens when a process dies halfway through? That’s what pulls me toward databases, runtimes, and operating systems.
 
-I’m a Core Infrastructure engineer at Harvey now, working on database performance.
+These days I’m a Core Infrastructure engineer at Harvey, working on database performance. Postgres is where I’m starting.
 
 ## Postgres in Focus
 
