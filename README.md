@@ -13,7 +13,7 @@ I’m writing [Postgres in Focus](https://postgres-in-focus.arunvoffl.chatgpt.si
 ## Other things I’ve built
 - **[EngramDB](https://github.com/pyalwin/engramdb):** What if retrieval followed the cross-references in a document, instead of just finding paragraphs that sound alike?
 - **[Codemesh](https://github.com/pyalwin/codemesh):** Gives coding agents memory across sessions so they don’t have to figure out the same repo every morning.
-- **[Cortex](https://github.com/pyalwin/cortex) and [AgreedPro](https://github.com/pyalwin/agreedpro):** Experiments in making AI output easier to check: traceable citations, token routing, and confidence scores to help decide when a person should review the result.
+- **[Cortex](https://github.com/pyalwin/cortex):** An experiment in making AI output easier to check: traceable citations, token routing, and confidence scores to help decide when a person should review the result.
 - **[Bifrost](https://github.com/pyalwin/bifrost) and [Frameforge](https://github.com/pyalwin/frameforge):** An Electron UI for Claude Code, and an MCP server for image generation that I published on npm.
 
 ## Writing
