@@ -1,8 +1,8 @@
 # Arun Venkataramanan
 
-Senior Software Engineer building applied AI systems, agent tooling, and retrieval infrastructure.
+Senior Software Engineer on the Core Infrastructure team at Harvey. My current focus is database performance.
 
-Integrations Architect at [Ottimate](https://ottimate.com), working on multi-tenant ERP integration platforms, deterministic RAG pipelines, and autonomous coding agents. 12+ years across product engineering, fintech SaaS, and platform architecture.
+Previously at [Ottimate](https://ottimate.com), I built multi-tenant ERP integration platforms and developer tools for AI agents. 12+ years across product engineering, fintech SaaS, and platform architecture.
 
 Based in Bangalore. Open to remote and international roles.
 
