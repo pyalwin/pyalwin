@@ -1,12 +1,14 @@
 # Hi, I'm Arun
 
-I like figuring out what software is doing when it surprises me. Lately that’s meant a lot of Postgres.
+An agent can write a SQL query in seconds. I’m interested in what happens after that: why Postgres picks one plan over another, what the query costs, and what changes when the data grows. That’s where I’m spending my time right now.
 
 I’m on the Core Infrastructure team at Harvey, where I work on database performance. Before that I was an integrations architect at [Ottimate](https://ottimate.com): I built a platform for connecting many customers’ ERPs, built retrieval pipelines where we could trace an answer back to its source, and worked on a coding agent you could watch as it ran and pick up again later. I’ve spent 12+ years across product engineering, fintech, and infrastructure.
 
-## Things I’ve built
+## Postgres in Focus
 
-- **[Postgres in Focus](https://postgres-in-focus.arunvoffl.chatgpt.site):** An interactive book that follows a query through Postgres. Start with one SQL statement and zoom in, one layer at a time.
+I’m writing [Postgres in Focus](https://postgres-in-focus.arunvoffl.chatgpt.site), an interactive book that follows a query through Postgres. Start with one SQL statement and zoom in, one layer at a time.
+
+## Other things I’ve built
 - **[EngramDB](https://github.com/pyalwin/engramdb):** What if retrieval followed the cross-references in a document, instead of just finding paragraphs that sound alike?
 - **[Codemesh](https://github.com/pyalwin/codemesh):** Gives coding agents memory across sessions so they don’t have to figure out the same repo every morning.
 - **[Cortex](https://github.com/pyalwin/cortex) and [AgreedPro](https://github.com/pyalwin/agreedpro):** Experiments in making AI output easier to check: traceable citations, token routing, and confidence scores to help decide when a person should review the result.
