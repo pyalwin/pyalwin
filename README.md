@@ -2,7 +2,9 @@
 
 An agent can write a SQL query in seconds. I’m interested in what happens after that: why Postgres picks one plan over another, what the query costs, and what changes when the data grows. That’s where I’m spending my time right now.
 
-I’m on the Core Infrastructure team at Harvey, where I work on database performance. Before that I was an integrations architect at [Ottimate](https://ottimate.com): I built a platform for connecting many customers’ ERPs, built retrieval pipelines where we could trace an answer back to its source, and worked on a coding agent you could watch as it ran and pick up again later. I’ve spent 12+ years across product engineering, fintech, and infrastructure.
+Over the past 12+ years, I’ve built product features, designed ERP integrations, and made tools for the engineers building them. As an integrations architect at [Ottimate](https://ottimate.com), I built a platform for connecting customers’ ERPs, retrieval pipelines that could trace an answer back to its source, and a coding agent you could watch as it ran and pick up again later.
+
+I’m a Core Infrastructure engineer at Harvey now, working on database performance. Over time I’ve found myself getting more curious about the layer underneath whatever I’m building. Right now, that layer is the database.
 
 ## Postgres in Focus
 
