@@ -1,6 +1,6 @@
 # Hi, I'm Arun
 
-I work on Core Infrastructure at Harvey. Lately that means a lot of Postgres: figuring out why a query got slow and catching the next one before it ships.
+I like figuring out what software is doing when it surprises me. Lately that’s meant a lot of Postgres. I work on Core Infrastructure at Harvey.
 
 Before Harvey I built ERP integrations at Ottimate. I also built an internal coding agent you could watch as it worked and pick back up later without starting over.
 
